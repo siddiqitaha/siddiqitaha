@@ -16,6 +16,9 @@ I'm a **Cloud & Systems Engineer** with 5+ years across **Microsoft Azure** and 
 - **Web / Frontend**: React, Vite, Tailwind CSS, JavaScript
 - **Languages**: Python, Bash, PowerShell, HCL, SQL
 
+### 🚀 Featured Projects
+- **[galileo-governed-openclaw](https://github.com/siddiqitaha/galileo-governed-openclaw)**: run an autonomous AI agent (OpenClaw) behind a fail-closed governor (Agent Control), with every tool-call decision streamed to Splunk and every LLM turn traced to Galileo for scoring. One `docker compose up`, all versions pinned for reproducible deploys.
+
 ### 📜 Certifications
 - ✅ **AZ-303** — Microsoft Azure Architect Technologies
 - ✅ **KCNA** — Kubernetes & Cloud Native Associate (Linux Foundation)
